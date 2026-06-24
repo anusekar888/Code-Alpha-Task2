@@ -1,0 +1,32 @@
+body{
+    font-family: Arial;
+    text-align:center;
+    background:lightblue;
+}
+
+input,textarea{
+    width:60%;
+    padding:10px;
+    margin:10px;
+}
+
+textarea{
+    height:100px;
+}
+
+button{
+    padding:10px 20px;
+    background:green;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+.post{
+    width:60%;
+    margin:auto;
+    background:white;
+    padding:15px;
+    margin-top:15px;
+    border-radius:10px;
+}
